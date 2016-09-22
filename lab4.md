@@ -1,5 +1,4 @@
-## # **The app must have a login page and on successful login it must take the user to the web**
-## # **service interaction page.**
+## # **The app must have a login page and on successful login it must take the user to the web-service interaction page.**
 
 Created the login activity of the user and scrrenshot as below
 ![](https://github.com/raghupavan/assignment4/blob/master/Documentation/Screenshot_2016-09-21-20-16-21.png)
